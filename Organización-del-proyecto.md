@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Estructura del proyecto
 El proyecto consta de los siguientes archivos:
 ```
