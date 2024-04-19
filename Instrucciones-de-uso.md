@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Requisitos previos
 
 ## Python
